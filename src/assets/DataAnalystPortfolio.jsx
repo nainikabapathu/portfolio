@@ -178,13 +178,21 @@ const DataAnalystPortfolio = () => {
                   >
                     View Projects
                   </Button>
-                  <Button 
-                    variant="outline-light" 
+                  <Button
+                    variant="outline-light"
                     size="lg"
                     style={{
                       borderRadius: '30px',
                       padding: '12px 30px',
                       fontWeight: '600'
+                    }}
+                    onClick={() => {
+                      const link = document.createElement('a');
+                      link.href = '/assets/doc/resume_attachment.pdf';
+                      link.download = 'resume_attachment.pdf';
+                      document.body.appendChild(link);
+                      link.click();
+                      document.body.removeChild(link);
                     }}
                   >
                     Download Resume

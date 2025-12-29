@@ -1,16 +1,90 @@
-# React + Vite
+# Data Analyst Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern portfolio website built with React and Vite, showcasing data analysis projects and skills.
 
-Currently, two official plugins are available:
+## 🚀 Getting Started
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Prerequisites
 
-## React Compiler
+- Node.js 18 or higher
+- npm or yarn
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Installation
 
-## Expanding the ESLint configuration
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Development
+
+Run the development server:
+```bash
+npm run dev
+```
+
+The app will be available at `http://localhost:5173`
+
+### Build
+
+Create a production build:
+```bash
+npm run build
+```
+
+Preview the production build:
+```bash
+npm run preview
+```
+
+## 📦 Deployment to Netlify
+
+This project is configured for easy deployment on Netlify.
+
+### Option 1: Deploy via Netlify UI
+
+1. Push your code to a Git repository (GitHub, GitLab, or Bitbucket)
+2. Log in to [Netlify](https://www.netlify.com/)
+3. Click "Add new site" → "Import an existing project"
+4. Connect your Git repository
+5. Netlify will automatically detect the build settings from `netlify.toml`:
+   - Build command: `npm run build`
+   - Publish directory: `dist`
+6. Click "Deploy site"
+
+### Option 2: Deploy via Netlify CLI
+
+1. Install Netlify CLI globally:
+   ```bash
+   npm install -g netlify-cli
+   ```
+
+2. Login to Netlify:
+   ```bash
+   netlify login
+   ```
+
+3. Initialize and deploy:
+   ```bash
+   netlify init
+   netlify deploy --prod
+   ```
+
+### Configuration
+
+The `netlify.toml` file contains the deployment configuration:
+- Build command: `npm run build`
+- Publish directory: `dist`
+- Redirects: All routes redirect to `index.html` for client-side routing
+
+## 🛠️ Tech Stack
+
+- **React 19** - UI library
+- **Vite** - Build tool and dev server
+- **Bootstrap 5** - CSS framework
+- **React Bootstrap** - Bootstrap components for React
+
+## 📝 License
+
+This project is private and proprietary.

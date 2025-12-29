@@ -187,12 +187,20 @@ const DataAnalystPortfolio = () => {
                       fontWeight: '600'
                     }}
                     onClick={() => {
-                      const link = document.createElement('a');
-                      link.href = '/assets/doc/nainika_resume.pdf';
-                      link.download = 'nainika_resume.pdf';
-                      document.body.appendChild(link);
-                      link.click();
-                      document.body.removeChild(link);
+                      try {
+                        const link = document.createElement('a');
+                        link.href = '/assets/doc/nainika_resume.pdf';
+                        link.download = 'nainika_resume.pdf';
+                        link.target = '_blank';
+                        link.rel = 'noopener noreferrer';
+                        document.body.appendChild(link);
+                        link.click();
+                        document.body.removeChild(link);
+                      } catch (error) {
+                        console.error('Error downloading resume:', error);
+                        // Fallback: open in new tab if download fails
+                        window.open('/assets/doc/nainika_resume.pdf', '_blank', 'noopener,noreferrer');
+                      }
                     }}
                   >
                     Download Resume

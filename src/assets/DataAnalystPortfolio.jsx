@@ -188,8 +188,8 @@ const DataAnalystPortfolio = () => {
                     }}
                     onClick={() => {
                       const link = document.createElement('a');
-                      link.href = '/assets/doc/resume_attachment.pdf';
-                      link.download = 'resume_attachment.pdf';
+                      link.href = '/assets/doc/nainika_resume.pdf';
+                      link.download = 'nainika_resume.pdf';
                       document.body.appendChild(link);
                       link.click();
                       document.body.removeChild(link);
